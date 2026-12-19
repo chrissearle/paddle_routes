@@ -12,8 +12,8 @@ importers:
   .:
     dependencies:
       '@nuxt/ui':
-        specifier: 4.13.2
-        version: 4.13.2(381af73d85c48b8116ed77c8b4b47069)
+        specifier: 4.13.3
+        version: 4.13.3(381af73d85c48b8116ed77c8b4b47069)
       fast-xml-parser:
         specifier: 5.12.1
         version: 5.12.1
@@ -922,8 +922,8 @@ packages:
     peerDependencies:
       '@nuxt/kit': '>=3.0.0'
 
-  '@nuxt/ui@4.13.2':
-    resolution: {integrity: sha512-Y3yPEC23sdafbiNrYCf5xZN3+g1Zgl3emfUi5REgg/Gmog2QvHt4KGBfufT+ryL87p4OVBVG5hjGq82Me+q1aQ==}
+  '@nuxt/ui@4.13.3':
+    resolution: {integrity: sha512-XQmJKGuUzc3b1U8AfjoaaAQ8rNT8+UiPeOyqK0yCi6pQf/jbpyEpzdFuqsJLxeZ5NbgHv8quB692Ef6hMRmJYg==}
     engines: {node: ^20.19.0 || >=22.12.0}
     peerDependencies:
       '@inertiajs/vue3': ^2.0.7 || ^3
@@ -6392,7 +6392,7 @@ snapshots:
       rc9: 3.1.0
       std-env: 4.3.0
 
-  '@nuxt/ui@4.13.2(381af73d85c48b8116ed77c8b4b47069)':
+  '@nuxt/ui@4.13.3(381af73d85c48b8116ed77c8b4b47069)':
     dependencies:
       '@floating-ui/dom': 1.8.0
       '@iconify/vue': 5.0.5(vue@3.5.47(typescript@6.0.3))
