@@ -23,7 +23,7 @@
   },
   "dependencies": {
     "@nuxt/ui": "4.13.3",
-    "fast-xml-parser": "5.12.1",
+    "fast-xml-parser": "5.12.2",
     "leaflet": "1.9.4",
     "nuxt": "4.7.1",
     "vue": "3.5.48",
